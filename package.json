@@ -1,0 +1,14 @@
+{
+  "name": "master-a-book",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local-first learning harness for turning serious books into durable mastery environments.",
+  "scripts": {
+    "validate": "node scripts/validate-harness.mjs",
+    "install:v0": "node scripts/install-v0-harness.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

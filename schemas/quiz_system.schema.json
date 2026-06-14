@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "master-a-book quiz system",
+  "type": "object",
+  "required": ["concept_prompts"],
+  "properties": {
+    "concept_prompts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "quick": { "type": "array", "items": { "type": "string" } },
+          "standard": { "type": "array", "items": { "type": "string" } },
+          "mastery": { "type": "array", "items": { "type": "string" } }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

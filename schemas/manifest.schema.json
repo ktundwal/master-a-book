@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "master-a-book manifest",
+  "type": "object",
+  "required": ["book", "learning_goal", "mastery_target", "preferred_order", "session_minutes", "concept_order"],
+  "properties": {
+    "book": {
+      "type": "object",
+      "required": ["title", "author", "edition", "source_status"],
+      "properties": {
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "edition": { "type": "string" },
+        "source_status": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "learning_goal": { "type": "string" },
+    "mastery_target": { "type": "string" },
+    "preferred_order": { "type": "string" },
+    "session_minutes": { "type": "integer", "minimum": 1 },
+    "concept_order": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": true
+}

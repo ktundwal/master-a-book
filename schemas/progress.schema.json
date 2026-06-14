@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "master-a-book progress",
+  "type": "object",
+  "required": ["current_concept", "completed_concepts", "concept_statuses", "last_session_date"],
+  "properties": {
+    "current_concept": { "type": ["string", "null"] },
+    "completed_concepts": { "type": "array", "items": { "type": "string" } },
+    "concept_statuses": { "type": "object", "additionalProperties": { "type": "string" } },
+    "last_session_date": { "type": ["string", "null"] }
+  },
+  "additionalProperties": true
+}

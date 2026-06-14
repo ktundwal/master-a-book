@@ -1,0 +1,13 @@
+{
+  "book": {
+    "title": "",
+    "author": "",
+    "edition": "",
+    "source_status": "unknown"
+  },
+  "learning_goal": "",
+  "mastery_target": "",
+  "preferred_order": "goal-first",
+  "session_minutes": 30,
+  "concept_order": []
+}
